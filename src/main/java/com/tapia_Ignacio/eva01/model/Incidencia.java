@@ -19,7 +19,7 @@ public class Incidencia {
     @NotBlank(message="Falta el estado de la incidencia")
     private String estado;
 
-    @NotBlank(message="Proporcione el nivel de prioridad")
+    
     @Min(value=0,message="El nivel debe ser un numero positivo")
     @Max(value=100,message="El nivel no puede ser mayor que 100")
     private int nivel;
